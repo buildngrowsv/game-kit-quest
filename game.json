@@ -1,0 +1,21 @@
+{
+  "kitId": "quest",
+  "title": "The Bell Below",
+  "locale": "en",
+  "seed": 42,
+  "config": {
+    "strikePower": 20,
+    "enemyPower": 26,
+    "startingCoins": 3,
+    "guardianHealth": 150,
+    "guidance": true
+  },
+  "scripts": [
+    "src/kits/combat/component.js",
+    "src/kits/progression/component.js",
+    "src/kits/quest/game.js"
+  ],
+  "slots": [
+    "crest"
+  ]
+}

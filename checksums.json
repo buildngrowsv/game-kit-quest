@@ -1,0 +1,10 @@
+{
+  "src/kits/combat/component.js": "f2aa818df6b4757242351a4ba1370f55870948e3d47e5d53f02ab359e5a56d26",
+  "src/kits/progression/component.js": "59798101b729a9378e297f2ea3cdc5b2941f6121c01b792e0c5a7bde9e2c5112",
+  "src/kits/quest/game.js": "d2e931e01e450ceb4d72596b0b6e6f9c9c1d0c064b6b9a08848422c2629fcc0f",
+  "game.json": "32810f77087559be1ba079f2f8b4ae95ff129f337d728850d4ffb3c7d73a69c1",
+  "assemble.mjs": "4c8c56d3a49e5461648c83ca3bf6dce124ecc96688693ce3c1d3c2589270a6d5",
+  "art.mjs": "5cebd058e4ed34ca82fc3bac0bc62de9c825062732144f774ab07c09a8bd0b79",
+  "player.mjs": "a3fb0704ad39bbaf11c1ac6f4443676275f0cb18c2f4322e1aeeef149159bc64",
+  "README.md": "659bbbfa10430294dfa0909d62e0f220953a624ffae84f9b50816a75db20d774"
+}
