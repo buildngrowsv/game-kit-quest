@@ -1,0 +1,445 @@
+{
+  "id": "quest",
+  "version": "1.0.0",
+  "title": {
+    "en": "The Bell Below",
+    "de": "Die versunkene Glocke",
+    "es": "La campana sumergida",
+    "fr": "La cloche engloutie",
+    "it": "La campana sommersa",
+    "pt-BR": "O sino submerso",
+    "nl": "De verzonken klok",
+    "pl": "Zatopiony dzwon",
+    "tr": "Batık Çan",
+    "ar": "الجرس الغارق",
+    "id": "Lonceng Terendam",
+    "ja": "海底の鐘",
+    "ko": "물속의 종",
+    "th": "ระฆังใต้สมุทร",
+    "vi": "Chuông dưới đáy biển",
+    "zh-TW": "海底之鐘"
+  },
+  "settings": [
+    {
+      "key": "relationship",
+      "label": {
+        "en": "Luma’s relationship to Pell",
+        "de": "Lumas Verwandtschaft mit Pell",
+        "es": "Parentesco de Luma con Pell",
+        "fr": "Lien de parenté entre Luma et Pell",
+        "it": "Parentela tra Luma e Pell",
+        "pt-BR": "Parentesco de Luma com Pell",
+        "nl": "Familieband van Luma met Pell",
+        "pl": "Kim Luma jest dla Pella",
+        "tr": "Luma’nın Pell ile akrabalığı",
+        "ar": "قرابة لوما ببيل",
+        "id": "Hubungan Luma dengan Pell",
+        "ja": "ペルとルマの続柄",
+        "ko": "펠과 루마의 관계",
+        "th": "ลูมาเป็นอะไรกับเพลล์",
+        "vi": "Quan hệ của Luma với Pell",
+        "zh-TW": "露瑪和佩爾的親屬關係"
+      },
+      "type": "select",
+      "default": "sister",
+      "options": [
+        {
+          "value": "sister",
+          "label": {
+            "en": "Sister",
+            "de": "Schwester",
+            "es": "Hermana",
+            "fr": "Sœur",
+            "it": "Sorella",
+            "pt-BR": "Irmã",
+            "nl": "Zus",
+            "pl": "Siostra",
+            "tr": "Kız kardeş",
+            "ar": "الأخت",
+            "id": "Saudara perempuan",
+            "ja": "妹",
+            "ko": "여동생",
+            "th": "น้องสาว",
+            "vi": "Em gái",
+            "zh-TW": "妹妹"
+          }
+        },
+        {
+          "value": "mother",
+          "label": {
+            "en": "Mother",
+            "de": "Mutter",
+            "es": "Madre",
+            "fr": "Mère",
+            "it": "Madre",
+            "pt-BR": "Mãe",
+            "nl": "Moeder",
+            "pl": "Matka",
+            "tr": "Anne",
+            "ar": "الأم",
+            "id": "Ibu",
+            "ja": "母",
+            "ko": "어머니",
+            "th": "แม่",
+            "vi": "Mẹ",
+            "zh-TW": "母親"
+          }
+        }
+      ]
+    },
+    {
+      "key": "keepsake",
+      "label": {
+        "en": "Pell’s keepsake",
+        "de": "Pells Andenken",
+        "es": "Recuerdo de Pell",
+        "fr": "Souvenir de Pell",
+        "it": "Ricordo di Pell",
+        "pt-BR": "Lembrança de Pell",
+        "nl": "Pells aandenken",
+        "pl": "Pamiątka Pella",
+        "tr": "Pell’in hatırası",
+        "ar": "تذكار بيل",
+        "id": "Kenang-kenangan Pell",
+        "ja": "ペルの形見",
+        "ko": "펠의 기념품",
+        "th": "ของที่ระลึกของเพลล์",
+        "vi": "Kỷ vật của Pell",
+        "zh-TW": "佩爾的信物"
+      },
+      "type": "select",
+      "default": "compass",
+      "options": [
+        {
+          "value": "compass",
+          "label": {
+            "en": "Compass",
+            "de": "Kompass",
+            "es": "Brújula",
+            "fr": "Boussole",
+            "it": "Bussola",
+            "pt-BR": "Bússola",
+            "nl": "Kompas",
+            "pl": "Kompas",
+            "tr": "Pusula",
+            "ar": "بوصلة",
+            "id": "Kompas",
+            "ja": "羅針盤",
+            "ko": "나침반",
+            "th": "เข็มทิศ",
+            "vi": "La bàn",
+            "zh-TW": "羅盤"
+          }
+        },
+        {
+          "value": "key",
+          "label": {
+            "en": "Tide key",
+            "de": "Gezeitenschlüssel",
+            "es": "Llave de las mareas",
+            "fr": "Clé des marées",
+            "it": "Chiave delle maree",
+            "pt-BR": "Chave das marés",
+            "nl": "Getijdensleutel",
+            "pl": "Klucz przypływów",
+            "tr": "Gelgit anahtarı",
+            "ar": "مفتاح المد",
+            "id": "Kunci pasang",
+            "ja": "潮の鍵",
+            "ko": "밀물 열쇠",
+            "th": "กุญแจน้ำขึ้น",
+            "vi": "Chìa khóa thủy triều",
+            "zh-TW": "潮汐鑰匙"
+          }
+        }
+      ]
+    },
+    {
+      "key": "answerCue",
+      "label": {
+        "en": "Answering music",
+        "de": "Antwortmusik",
+        "es": "Música de respuesta",
+        "fr": "Réponse musicale",
+        "it": "Risposta musicale",
+        "pt-BR": "Resposta musical",
+        "nl": "Antwoordmuziek",
+        "pl": "Muzyczna odpowiedź",
+        "tr": "Yanıt müziği",
+        "ar": "لحن الرد",
+        "id": "Musik balasan",
+        "ja": "返歌",
+        "ko": "응답 음악",
+        "th": "ทำนองตอบรับ",
+        "vi": "Nhạc hồi đáp",
+        "zh-TW": "回應樂曲"
+      },
+      "type": "select",
+      "default": "choir",
+      "options": [
+        {
+          "value": "choir",
+          "label": {
+            "en": "Bowed choir",
+            "de": "Streicherchor",
+            "es": "Coro de cuerdas",
+            "fr": "Chœur à cordes",
+            "it": "Coro di archi",
+            "pt-BR": "Coro de cordas",
+            "nl": "Strijkerskoor",
+            "pl": "Chór smyczków",
+            "tr": "Yaylılar korosu",
+            "ar": "جوقة الوتريات",
+            "id": "Paduan gesek",
+            "ja": "弦の合唱",
+            "ko": "현악 합주",
+            "th": "หมู่เครื่องสาย",
+            "vi": "Dàn dây",
+            "zh-TW": "弦樂合奏"
+          }
+        },
+        {
+          "value": "bells",
+          "label": {
+            "en": "Bronze bells",
+            "de": "Bronzeglocken",
+            "es": "Campanas de bronce",
+            "fr": "Cloches de bronze",
+            "it": "Campane di bronzo",
+            "pt-BR": "Sinos de bronze",
+            "nl": "Bronzen klokken",
+            "pl": "Dzwony z brązu",
+            "tr": "Tunç çanlar",
+            "ar": "أجراس برونزية",
+            "id": "Lonceng perunggu",
+            "ja": "青銅の鐘",
+            "ko": "청동 종",
+            "th": "ระฆังสำริด",
+            "vi": "Chuông đồng",
+            "zh-TW": "青銅鐘"
+          }
+        }
+      ]
+    },
+    {
+      "key": "strikePower",
+      "type": "number",
+      "min": 14,
+      "max": 28,
+      "step": 1,
+      "default": 20,
+      "label": {
+        "en": "Base sword damage",
+        "de": "Grundschaden des Schwerts",
+        "es": "Daño base de la espada",
+        "fr": "Dégâts de base de l’épée",
+        "it": "Danni base della spada",
+        "pt-BR": "Dano básico da espada",
+        "nl": "Basisschade zwaard",
+        "pl": "Bazowe obrażenia miecza",
+        "tr": "Temel kılıç hasarı",
+        "ar": "ضرر السيف الأساسي",
+        "id": "Daya rusak dasar pedang",
+        "ja": "剣の基本ダメージ",
+        "ko": "기본 검 피해량",
+        "th": "ความเสียหายพื้นฐานของดาบ",
+        "vi": "Sát thương cơ bản của kiếm",
+        "zh-TW": "劍的基礎傷害"
+      }
+    },
+    {
+      "key": "enemyPower",
+      "type": "number",
+      "min": 14,
+      "max": 40,
+      "step": 1,
+      "default": 26,
+      "label": {
+        "en": "Enemy damage before armor",
+        "de": "Gegnerschaden vor Rüstung",
+        "es": "Daño rival antes de la armadura",
+        "fr": "Dégâts adverses avant armure",
+        "it": "Danni nemici prima dell’armatura",
+        "pt-BR": "Dano inimigo antes da armadura",
+        "nl": "Vijandelijke schade vóór pantser",
+        "pl": "Obrażenia wroga przed pancerzem",
+        "tr": "Zırhtan önce düşman hasarı",
+        "ar": "ضرر الخصم قبل الدرع",
+        "id": "Serangan musuh sebelum zirah",
+        "ja": "防御前の敵ダメージ",
+        "ko": "방어 적용 전 적 피해량",
+        "th": "ความเสียหายศัตรูก่อนหักเกราะ",
+        "vi": "Sát thương địch trước giáp",
+        "zh-TW": "護甲減免前的敵方傷害"
+      }
+    },
+    {
+      "key": "startingCoins",
+      "type": "number",
+      "min": 0,
+      "max": 12,
+      "step": 1,
+      "default": 3,
+      "label": {
+        "en": "Starting coins",
+        "de": "Startmünzen",
+        "es": "Monedas iniciales",
+        "fr": "Pièces de départ",
+        "it": "Monete iniziali",
+        "pt-BR": "Moedas iniciais",
+        "nl": "Startmunten",
+        "pl": "Monety na start",
+        "tr": "Başlangıç parası",
+        "ar": "عملات البداية",
+        "id": "Koin awal",
+        "ja": "初期コイン",
+        "ko": "시작 동전",
+        "th": "เหรียญเริ่มต้น",
+        "vi": "Xu ban đầu",
+        "zh-TW": "起始金幣"
+      }
+    },
+    {
+      "key": "guardianHealth",
+      "type": "number",
+      "min": 90,
+      "max": 220,
+      "step": 1,
+      "default": 150,
+      "label": {
+        "en": "Bell whale health",
+        "de": "Leben des Glockenwals",
+        "es": "Salud de la ballena",
+        "fr": "Santé de la baleine",
+        "it": "Salute della balena",
+        "pt-BR": "Vida da baleia",
+        "nl": "Leven klokwalvis",
+        "pl": "Zdrowie wieloryba",
+        "tr": "Çan balinasının canı",
+        "ar": "صحة حوت الجرس",
+        "id": "Nyawa paus lonceng",
+        "ja": "鐘のクジラの体力",
+        "ko": "종고래 체력",
+        "th": "พลังชีวิตวาฬระฆัง",
+        "vi": "Máu cá voi mang chuông",
+        "zh-TW": "鐘鯨生命"
+      }
+    },
+    {
+      "key": "guidance",
+      "type": "boolean",
+      "default": true,
+      "label": {
+        "en": "Show counter hints",
+        "de": "Kontertipps anzeigen",
+        "es": "Mostrar pistas de contraataque",
+        "fr": "Afficher les ripostes",
+        "it": "Mostra contromosse",
+        "pt-BR": "Mostrar dicas de contra-ataque",
+        "nl": "Toon tegenzetten",
+        "pl": "Pokazuj kontry",
+        "tr": "Karşı hamle ipuçları",
+        "ar": "إظهار تلميحات الرد",
+        "id": "Tampilkan petunjuk balasan",
+        "ja": "対処法を表示",
+        "ko": "대응 힌트 표시",
+        "th": "แสดงวิธีรับมือ",
+        "vi": "Hiện gợi ý phản đòn",
+        "zh-TW": "顯示應對提示"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "kind": "texture",
+      "key": "gneiss",
+      "path": "assets/gneiss.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "tideskin",
+      "path": "assets/tideskin.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "crest",
+      "path": "assets/crest.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "linen",
+      "path": "assets/linen.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "cedar",
+      "path": "assets/cedar.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "patina",
+      "path": "assets/patina.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "nacre",
+      "path": "assets/nacre.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "staves",
+      "path": "assets/staves.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "whitecaps",
+      "path": "assets/whitecaps.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "oilskin",
+      "path": "assets/oilskin.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "saddlery",
+      "path": "assets/saddlery.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "quayCloth",
+      "path": "assets/quayCloth.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    },
+    {
+      "kind": "texture",
+      "key": "quayFaces",
+      "path": "assets/quayFaces.png",
+      "source": "Genflick procedural surface in materials/",
+      "license": "MIT"
+    }
+  ]
+}

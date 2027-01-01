@@ -1,0 +1,196 @@
+{
+  "game": "quest",
+  "study": "https://genflick.com/blog/research/the-bell-below-open-world-navigation",
+  "revision": "The Bell Below · desktop arrival and first duel",
+  "protocol": "Select consecutive browser callbacks wholly inside each pair of actions. Bin each gap to a tenth of a millisecond. In each ordered pair the first number is tenths of a millisecond and the second is the count. Use cumulative counts to recover the middle value or the mean of the two middle values.",
+  "limits": "The measured session included screenshot capture. A long callback gap can include capture work. These distributions preserve the median and maximum but lose the time order, so they cannot attribute a stall to any game subsystem.",
+  "observations": {
+    "spans": [
+      {
+        "from": "course",
+        "to": "moor",
+        "bins": [
+          [
+            165,
+            4
+          ],
+          [
+            166,
+            196
+          ],
+          [
+            167,
+            329
+          ],
+          [
+            168,
+            17
+          ],
+          [
+            333,
+            7
+          ],
+          [
+            334,
+            5
+          ],
+          [
+            500,
+            2
+          ],
+          [
+            1001,
+            1
+          ],
+          [
+            2666,
+            1
+          ],
+          [
+            4500,
+            1
+          ],
+          [
+            6500,
+            1
+          ],
+          [
+            10166,
+            1
+          ]
+        ]
+      },
+      {
+        "from": "interview",
+        "to": "fight",
+        "bins": [
+          [
+            165,
+            2
+          ],
+          [
+            166,
+            169
+          ],
+          [
+            167,
+            271
+          ],
+          [
+            168,
+            16
+          ],
+          [
+            334,
+            2
+          ],
+          [
+            499,
+            1
+          ],
+          [
+            2667,
+            1
+          ],
+          [
+            3000,
+            1
+          ],
+          [
+            3167,
+            1
+          ],
+          [
+            3667,
+            1
+          ],
+          [
+            4834,
+            1
+          ],
+          [
+            5333,
+            1
+          ],
+          [
+            10166,
+            3
+          ],
+          [
+            10167,
+            1
+          ]
+        ]
+      },
+      {
+        "from": "fight",
+        "to": "slash",
+        "bins": [
+          [
+            165,
+            1
+          ],
+          [
+            166,
+            72
+          ],
+          [
+            167,
+            117
+          ],
+          [
+            168,
+            7
+          ],
+          [
+            333,
+            1
+          ],
+          [
+            1834,
+            1
+          ],
+          [
+            2333,
+            1
+          ],
+          [
+            10166,
+            4
+          ],
+          [
+            10167,
+            1
+          ],
+          [
+            61831,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "from": "course",
+      "to": "moor",
+      "count": 565,
+      "medianMs": 16.7,
+      "maxMs": 1016.6
+    },
+    {
+      "from": "interview",
+      "to": "fight",
+      "count": 471,
+      "medianMs": 16.7,
+      "maxMs": 1016.7
+    },
+    {
+      "from": "fight",
+      "to": "slash",
+      "count": 206,
+      "medianMs": 16.7,
+      "maxMs": 6183.1
+    }
+  ]
+}
